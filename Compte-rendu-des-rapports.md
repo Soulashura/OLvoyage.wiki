@@ -13,6 +13,9 @@ Pas de difficultés particulières.
 Cette requête m'a demandé du temps avant de bien maîtriser la gestion des dates et de son format dans la clause CASE.
 Une autre subtilité résidait dans le FULL OUTER JOIN lors de la jointure de la table T_PASS, de manière à ce que tous les clients soient affichés.
 
+## Rapport 6 - Statistiques - _par Adriano ASSANTE
+La difficulté ici était de bien utiliser les fonctions "COUNT()" dans un même "SELECT". Pour cette requête j'ai rencontré quelques problèmes, en particulier lorsqu'il fallait compter le nombres d'abonnements totaux sans compter les abonnements périmés
+
 ## Rapport 7 - Top-5 des trains - _Par Rémi MAFAT_
 Il a fallu utiliser une sous-requête dans le FROM avec son ORDER BY, de manière à bien utiliser la clause ROWNUM.
 Aussi, il fallait préciser le format des dates avec les heures et minutes.
@@ -42,3 +45,5 @@ Après avoir réussi à indenté les différents noms des employés, j'ai utilis
 
 ## Rapport 17 - Paiement des réservations - _Par Rémi MAFAT_
 Après avoir compris que dans cette requête il fallait utiliser un UPDATE pour modifier certaines données, j'ai utilisé une importante sous-requête pour faire le calcul du prix d'une réservation qui est en fait la somme des prix de chaque tocket de la réservation, tous plus ou moins impactés par les augmentations dues à la classe du train, et par les réductions dues aux abonnements. Pour ces augmentations ou réductions de prix, j'ai du utilisé un NVL en cas où la valeur est nulle, mais également un CASE afin de savoir grâce à un modèle de date indiquant le jour de la semaine, si l'on devait appliquer les réductions de la semaine ou du week end. Enfin, j'ai du penser à faire un FULL OUTER JOIN afin que tous les billets d'une réservations soient pris en compte, même lorsqu'il n'y a pas d'abonnements, et donc de réductions.
+
+##
